@@ -4,11 +4,15 @@
 
 Keep your favourite tool for capturing. Ledge is for what comes after.
 
+**[See it in action at bryzrstudio.com/Ledge](https://bryzrstudio.com/Ledge/)**
+
 ## Download
 
 **[Download the latest version](https://github.com/bryzyvibe/Ledge/releases/latest)** · macOS 26 (Tahoe) or later · Apple silicon
 
 Unzip it, drag Ledge to Applications and open it. Ledge is signed with Developer ID, notarized by Apple, and keeps itself up to date.
+
+The [setup guide](https://bryzrstudio.com/Ledge/setup/) lists the best settings for the Mac's own screenshots and for CleanShot X.
 
 ## Free
 
@@ -31,15 +35,15 @@ One payment, no subscription, for up to 3 Macs. Try it free for 7 days from Sett
 - **Copy Text, Share, Save As,** rotate, flip and resize.
 - **Smart edge, double-tap to open, CleanShot sync, numbered export, Clean up** and badge colours.
 
-**[Buy Ledge Pro](https://buy.polar.sh/polar_cl_HtjL0ePHEtoRHLcaD4WXrlhxgNDH9s5a9qRo24JlllB)**, then paste your key into Settings → Ledge Pro.
+**[Buy Ledge Pro](https://buy.polar.sh/polar_cl_HtjL0ePHEtoRHLcaD4WXrlhxgNDH9s5a9qRo24JlllB)**, then paste your key into Settings → Ledge Pro. Changed your mind? You have 14 days: see [refunds](https://bryzrstudio.com/Ledge/refunds/).
 
 ## Privacy
 
-Your screenshots stay on your Mac, and text is read on your Mac too. Ledge goes online to check for updates and, if you use a licence key, to check that key. It changes or deletes a file only when you ask it to, or if you turn on Clean up.
+Your screenshots stay on your Mac, and text is read on your Mac too. Ledge goes online to check for updates and, if you use a licence key, to check that key. It changes or deletes a file only when you ask it to, or if you turn on Clean up. Read the full [privacy policy](https://bryzrstudio.com/Ledge/privacy/) and [terms](https://bryzrstudio.com/Ledge/terms/).
 
 ## Feedback
 
-Found a bug or want something? [Open an issue](https://github.com/bryzyvibe/Ledge/issues).
+Found a bug or want something? [Open an issue](https://github.com/bryzyvibe/Ledge/issues) or email [ledge@bryzrstudio.com](mailto:ledge@bryzrstudio.com).
 
 ## Credits
 
